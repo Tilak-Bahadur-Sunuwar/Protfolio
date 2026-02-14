@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tilak Sunuwar | Data Analyst</title>
+
+<!-- Favicon -->
+<link rel="icon" href="Image/profile_image3.jpeg" type="image/x-icon">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link rel="stylesheet" href="CSS/style.css">
+
+<style>
+    
+</style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Portfolio.</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="menu-btn" onclick="toggleMenu()">
+        <i class="fa-solid fa-bars"></i>
+    </div>
+</header>
+
+<nav id="mobileMenu" class="mobile-nav">
+    <button class="cancel-btn" id="cancelBtn" onclick="closeMenu()"><i class="fa-solid fa-xmark"></i></button>
+    <a href="#">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <div class="hero-text">
+        <h3>Hello, I'm</h3>
+        <h1>Tilak Bahadur Sunuwar</h1>
+        <h3>I'm a <span class="typing"></span></h3>
+        <p>BIM student and aspiring Data Analyst skilled in SQL, Python, Excel, and Power BI.</p>
+        <a href="File/Tilak_Bahadur_Sunuwar_Resume.pdf" alt="file not found" target="_
+        " class="btn">Download CV</a>
+    </div>
+    <div class="hero-img">
+        <img src="Image/profile_image1.jpeg" alt="profile">
+    </div>
+</section>
+
+<section id="about">
+    <h2 class="section-title">About Me</h2>
+    <div class="about">
+        <img src="Image/profile_image1.jpeg" alt="About Me">
+        <p>
+        I am a dedicated BIM student passionate about data analytics and technology. Skilled in SQL, Python, Excel, and Power BI, I enjoy uncovering insights and helping organizations make data-driven decisions. I have experience in cleaning, analyzing, and visualizing data, creating interactive dashboards, and optimizing processes. Beyond technical skills, I am a problem-solver with a keen eye for detail, constantly learning new tools and techniques to enhance efficiency and accuracy. I aim to leverage my knowledge to drive meaningful impact and support informed business strategies.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skills-bars">
+        <div class="skill-bar">
+            <div class="skill-info"><span>SQL</span><span>75%</span></div>
+            <div class="bar"><div class="progress" style="width:75%"></div></div>
+        </div>
+        <div class="skill-bar">
+            <div class="skill-info"><span>Excel</span><span>60%</span></div>
+            <div class="bar"><div class="progress" style="width:60%"></div></div>
+        </div>
+        <div class="skill-bar">
+            <div class="skill-info"><span>Power BI</span><span>75%</span></div>
+            <div class="bar"><div class="progress" style="width:75%"></div></div>
+        </div>
+        <div class="skill-bar">
+            <div class="skill-info"><span>Git</span><span>60%</span></div>
+            <div class="bar"><div class="progress" style="width:60%"></div></div>
+        </div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects">
+        <div class="project-card">
+           <img src="Image/sales_dashboard.png" alt="Sales Dashboard" onclick="openModal(this)">
+            <div class="project-info">
+                <h3>Sales Dashboard</h3>
+                <p>Interactive Power BI dashboard analyzing regional sales performance.</p>
+            </div>
+        </div>
+        <div class="project-card">
+            <img src="project2.jpg" alt="Project 2">
+            <div class="project-info">
+                <h3>SQL Data Analysis</h3>
+                <p>Exploratory analysis using advanced SQL queries.</p>
+            </div>
+        </div>
+        <div class="project-card">
+            <img src="project3.jpg" alt="Project 3">
+            <div class="project-info">
+                <h3>Python Data Cleaning</h3>
+                <p>Cleaned and analyzed large datasets using Pandas.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="education-container">
+        <div class="education-card">
+            <h3>Higher Secondary School</h3>
+            <h4>Vinay Siddha College</h4>
+            <p>Chabahil</p>
+            <span>2019 - 2021</span>
+        </div>
+        <div class="education-card">
+            <h3>Bachelor in Information Management (BIM)</h3>
+            <h4>Kantipur College of Management and IT</h4>
+            <p>Basuki Marga, Mid-Baneshwor</p>
+            <span>2022 - 2026</span>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="section-title">Let's Connect</h2>
+    <div class="contact-socials">
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=tilakbahadursunuwar03@gmail.com" target="_blank">
+    <i class="fa-solid fa-envelope"></i> Gmail
+</a>
+
+        <a href="https://www.linkedin.com/in/tilak-bahadur-sunuwar-914034336/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="https://github.com/Tilak-Bahadur-Sunuwar" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        <a href="https://www.instagram.com/itsmekabisunuwar/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+        <a href="https://www.facebook.com/kabi.sunuwar.620455" target="_blank"><i class="fab fa-facebook"></i> Facebook</a>
+    </div>
+</section>
+
+<footer>
+    © 2026 Tilak Sunuwar | Data Analyst Portfolio
+</footer>
+<div class="image-modal" id="imageModal">
+    <span class="modal-close" onclick="closeModal()">&times;</span>
+    <img id="modalImg">
+</div>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script src="Js/prot_js.js"></script>
+</body>
+</html>
